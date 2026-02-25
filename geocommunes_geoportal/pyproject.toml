@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geocommunes_geoportal"
+version = "0.0.1"
+description = "Utility functions for GeoCommunes GeoPortal"
+readme = "README.md"
+authors = [
+  { name="Jemin Khunt", email="cyber.jemin@gmail.com" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/jeminsec/geocommunes_geoportal"
